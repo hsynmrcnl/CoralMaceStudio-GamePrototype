@@ -1,7 +1,7 @@
 {
   "name": "Fifty Faces",
   "short_name": "Fifty Faces",
-  "description": "You are a single light in the dark. Your fleet fights the bugs by itself, you make it grow.",
+  "description": "You are a single light in the dark. Your fleet fights the Noctar by itself, you make it grow.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
