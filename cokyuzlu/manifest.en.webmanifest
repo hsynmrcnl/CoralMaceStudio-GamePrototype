@@ -1,0 +1,37 @@
+{
+  "name": "Fifty Faces",
+  "short_name": "Fifty Faces",
+  "description": "You are a single light in the dark. Your fleet fights the bugs by itself, you make it grow.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#040609",
+  "theme_color": "#040609",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./simge/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./simge/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./simge/maske-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./simge/simge.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
