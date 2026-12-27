@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr" data-kayit="feda:">
+<head>
+<meta charset="utf-8">
+<title>Feda</title>
+<link rel="icon" type="image/png" href="./ikon-192.png">
+<link rel="apple-touch-icon" href="./ikon-maske-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#080412">
+<meta name="description" content="Feda: neon çizgili, üç boyutlu bir uzay roguelite tower defense oyunu. Oyuncu, solucan deliğinden çıkan binlerce böceğe karşı uzayda asılı platformlara kule diker, kuleleri 7 seviyede iki kez yol ayrımından geçirip evrimleştirir, kart seçer, kalkanlarla akıntıları büküp böcekleri zayıflatır ve kurtardığı gezegenlerin filosunu çağırır. Her run'da üç gezegenden birini korur; savaş sırasında düşen ikisi böcekleri evrimleştirir, kurtulan gezegen galaksi biçimindeki yetenek ağacına yerleşir. Bilgisayarda ve telefonda oynanır. TD, kule savunması.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="./stil.css?v=55ea13f420">
+</head>
+<body>
+<canvas id="scene" aria-label="Oyun alanı"></canvas>
+
+<div id="hud" hidden>
+  <section id="res">
+    <div class="big"><i class="dia"></i><b id="en">0</b><span>enerji</span></div>
+    <div class="big"><b id="dalga">0/0</b><span>dalga</span></div>
+    <div class="big"><b id="sayi">0</b><span id="sayiT">böcek sahada</span></div>
+  </section>
+
+  <section id="next">
+    <h2 id="nextT">Sıradaki dalga</h2>
+    <p id="olay" hidden></p>
+    <ul id="nextL"></ul>
+    <button id="call" class="go">Dalgayı başlat</button>
+    <div id="eller" aria-label="Aldığın kartlar"></div>
+  </section>
+
+  <section id="planet">
+    <p><b id="leak">0</b><span id="leakM"> / 100 kaçak</span></p>
+    <div class="bar" id="lbar"><i></i><s style="left:30%"></s><s style="left:70%"></s></div>
+    <p id="dal"></p>
+    <div id="komsu" hidden aria-label="Korumadığın gezegenler"></div>
+    <canvas id="pcan"></canvas>
+  </section>
+
+  <div id="lbls"></div>
+  <div id="boss" hidden><span id="bossT">Mothership</span><div class="bar"><i></i></div></div>
+  <div id="seri" hidden><b id="seriN">0</b><span id="seriT">seri</span></div>
+  <div id="toast" role="status"></div>
+  <div id="hint" hidden><p></p><button id="hintX">Anladım</button></div>
+  <div id="tip" hidden></div>
+
+  <section id="tpanel" hidden></section>
+
+  <nav id="bar"><div id="towers"></div><div id="powers"></div></nav>
+  <nav id="side">
+    <div id="cams"><button data-c="genel">Genel</button><button data-c="delik">Delik</button><button data-c="gezegen">Gezegen</button><button data-c="ust">Üst</button><button data-c="alt">Alt</button></div>
+    <div id="spd"><button data-s="0">Dur</button><button data-s="1">1×</button><button data-s="2">2×</button><button data-s="3">3×</button></div>
+    <div id="opt"><button id="bSeyir" title="Arayüzü gizler, kamera savaşı kendisi izler (C)">Seyir</button><button id="bAyar">Ayarlar</button><button id="bCik">Çık</button></div>
+  </nav>
+  <section id="test" hidden>
+    <h2>Test araçları</h2><p id="tInfo"></p>
+    <div><button data-t="en">+500 enerji</button><button data-t="dalga">Dalgayı bitir</button><button data-t="kart">Kart aç</button><button data-t="filo">Filoyu doldur</button><button data-t="agac">Evrimleri aç</button><button data-t="kacak">+100 kaçak</button><button data-t="kazan">Run'ı kazan</button><button data-t="kaybet">Run'ı kaybet</button></div>
+  </section>
+</div>
+
+<main id="screen"></main>
+<div id="kartlar" hidden role="dialog" aria-label="Kart seçimi"></div>
+<canvas id="cine" hidden></canvas>
+<div id="cineT" hidden></div>
+<div id="nisanlar" aria-live="polite"></div>
+<button id="seyirB" hidden>Seyir modu. Çıkmak için dokun</button>
+<div id="kesme"></div>
+<div id="hiz" hidden role="status"><p id="hizT"></p><button id="hizX">Vazgeç</button></div>
+<div id="ayar" hidden role="dialog" aria-label="Ayarlar"></div>
+<div id="load"><p>Harita kuruluyor</p></div>
+<script type="module" src="./oyun.js?v=ff9d89bdcf"></script>
+</body>
+</html>
