@@ -1,0 +1,43 @@
+# Nabız Çemberi — lisanslar ve jenerik
+
+**Nabız Çemberi** © 2026 Hüseyin. Tüm hakları saklıdır. Oyunun kodu, tasarımı, metinleri ve görselleri izinsiz kopyalanamaz, değiştirilemez, dağıtılamaz ya da başka bir sitede yayınlanamaz.
+
+Oyunda kullanılan üçüncü taraf malzemeler ve lisansları:
+
+## Ses örnekleri: Yeni set (CC0 / kamu malı)
+- VSCO 2 Community Edition, Versilian Studios: CC0 1.0
+- VCSL (Versilian Community Sample Library): CC0 1.0
+- sfzinstruments: virtuosity_drums, karoryfer.black-and-blue-basses, karoryfer-bigcat.cello: CC0 1.0
+
+CC0 atıf istemez; teşekkür olarak anılır.
+
+## Ses örnekleri: Klasik set (FluidR3, MIT)
+Fluid (R3) General MIDI SoundFont, Frank Wen. Örnekler Sergey Surikov'un webaudiofontdata dönüşümünden (FluidR3_GM) alınmıştır;
+oyun WebAudioFont oynatıcı kodunu (GPL-3.0) kullanmaz, kendi oynatıcısıyla çalar.
+
+```
+Fluid (R3) SoundFont
+Copyright (c) 2000-2002, 2008 Frank Wen <getfrank@gmail.com>
+I hereby release Fluid under the MIT license, as described in COPYING.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Yazı tipleri (SIL Open Font License 1.1)
+Unbounded, Press Start 2P, Instrument Sans, JetBrains Mono, Chakra Petch, Rubik Dirt, Courier Prime, Fraunces, Monoton, Righteous. Google Fonts'tan yüklenir, oyunla birlikte dağıtılmaz.
