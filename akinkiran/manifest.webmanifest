@@ -1,0 +1,38 @@
+{
+  "name": "Akınkıran",
+  "short_name": "Akınkıran",
+  "description": "Sanal ortamda virüs akınına karşı tek elle savaş. Kodunu satır satır kur, güncelle, Korsan'ı yen.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./simge/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./simge/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./simge/maske-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./simge/simge.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
